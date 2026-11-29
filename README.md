@@ -148,18 +148,21 @@ Small electronics, microcontrollers, animatronics, and local AI integration.
 
 <div align="center">
 
+
+<div align="center">
+
 ### CONNECTION TERMINATED
 
-```text
-------------------------------------------------
-       THANK YOU FOR VISITING NODE BG-011
+<hr />
 
-             ALL SYSTEMS OPERATIONAL
-                 END OF FILE
-------------------------------------------------
-```
+**THANK YOU FOR VISITING NODE BG-011**
+
+**ALL SYSTEMS OPERATIONAL**
+
+`END OF FILE`
+
+<hr />
 
 <sub>PERSONAL HOMEPAGE · BELGRADE, YUGOSLAVIA · 2026</sub>
 
 </div>
-
