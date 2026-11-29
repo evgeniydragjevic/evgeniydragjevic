@@ -3,7 +3,7 @@
 
 # ☭ EVGENIY'S WORKSHOP ☭
 
-`[ SYSTEM ONLINE ]` ` [ EST. 2026 ]` ` [ TENNESSEE, USA ]`
+`[ SYSTEM ONLINE ]` ` [ EST. 2026 ]` ` [ BELGRADE, YUGOSLAVIA ]`
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=18&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=500&lines=Welcome+to+my+little+corner+of+the+internet...;Exploring+the+world+of+computers...;Building+things+that+probably+shouldn't+exist." />
 
