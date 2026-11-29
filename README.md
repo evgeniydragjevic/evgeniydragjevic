@@ -1,100 +1,165 @@
 
 <div align="center">
 
-```text
+# EVGENIY'S COMPUTER TERMINAL
 
-╔══════════════════════════════════════════════════════════╗
-║                                                          ║
-║            ███  █ █  ███  ███  █ █  ███  █ █             ║
-║            █    █ █  █    █    ███   █   █ █             ║
-║            ██   █ █  █ █  ███  ███   █    █              ║
-║            █    █ █  █ █  █    ███   █    █              ║
-║            ███   █   ███  ███  █ █  ███   █              ║
-║                                                          ║
-║              PERSONAL COMPUTER TERMINAL                  ║
-║                  BELGRADE, YUGOSLAVIA                    ║
-║                                                          ║
-╚══════════════════════════════════════════════════════════╝
+`BELGRADE, YUGOSLAVIA` · `NODE BG-011` · `EST. 2026`
 
-```
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=16&duration=3000&pause=1200&color=00FF66&center=true&vCenter=true&width=550&lines=Welcome+to+my+corner+of+the+internet.;Establishing+connection...;Connection+established.;Please+enjoy+your+stay." />
 
-`[ NODE: BG-011 ]` ` [ STATUS: ONLINE ]` ` [ MODE: INTERACTIVE ]`
-
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=16&duration=2500&pause=900&color=00FF66&center=true&vCenter=true&width=600&lines=Connecting+to+remote+host...;Handshake+established.;Welcome+to+my+little+corner+of+the+net.;Please+leave+your+shoes+at+the+door." />
+[ HOME ](https://github.com/evgeniydragjevic) | [ PROJECTS ](https://github.com/evgeniydragjevic?tab=repositories) | [ SOURCE CODE ](https://github.com/evgeniydragjevic)
 
 </div>
 
 ---
 
-### `01 // USER INFORMATION`
+<table>
+<tr>
+<td width="65%" valign="top">
+
+### `01. ABOUT THE OPERATOR`
+
+Hello, I'm **Evgeniy**.
+
+I'm an aspiring IT professional, hardware enthusiast, and independent tinkerer.
+
+I spend my time experimenting with computers, networking, Linux, self-hosted infrastructure, local AI, and electronics projects.
+
+I have a particular appreciation for old hardware, forgotten technology, and the early internet.
+
+</td>
+<td width="35%" valign="top">
+
+### `SYSTEM STATUS`
 
 ```ini
-[USER]
-HANDLE       = evgeniy
-LOCATION     = Belgrade, Yugoslavia
-OCCUPATION   = aspiring IT professional
-INTERESTS    = computers, networks, hardware, software
-CURRENT_MODE = tinkering
+NODE       = BG-011
+STATUS     = ONLINE
+OPERATOR   = EVGENIY
+LOCATION   = BELGRADE
+PLATFORM   = GITHUB
+CONNECTION = ESTABLISHED
 ```
 
-I like computers, old hardware, networking, Linux, self-hosting, and experimenting with things that probably don't need to be experimented with.
+</td>
+</tr>
+</table>
 
-Usually found somewhere between a terminal window, a server rack, and a questionable hardware project.
+---
 
-### `02 // PROJECT DIRECTORY`
+### `02. CERTIFICATIONS & QUALIFICATIONS`
 
-| DIRECTORY | DESCRIPTION | STATE |
-|:---|:---|:---|
-| [arma-radio-translator](https://github.com/evgeniydragjevic/arma-radio-translator) | Local Russian-to-English radio translation for Arma Reforger | `ACTIVE` |
-| `/homelab` | Servers, virtualization, networking, self-hosted services | `ONGOING` |
-| `/robotics` | Animatronics, microcontrollers, local AI experiments | `IN DEVELOPMENT` |
+| CERTIFICATION | ISSUER |
+|:---|:---|
+| IBM z/OS Practitioner | IBM |
+| Google IT Support Professional Certificate | Google |
+| CompTIA Tech+ | CompTIA |
 
-### `03 // SYSTEM CONFIGURATION`
+---
 
-[![Windows](https://img.shields.io/badge/Windows-10-0078D6?style=flat-square&logo=windows)](https://www.microsoft.com/windows)
-[![Linux Mint](https://img.shields.io/badge/Linux-Mint-87CF3E?style=flat-square&logo=linuxmint&logoColor=black)](https://linuxmint.com/)
-[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
-[![NVIDIA](https://img.shields.io/badge/GPU-RTX_3070-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://nvidia.com)
+### `03. PROJECT ARCHIVE`
 
-**TOOLS & ENVIRONMENT**
+<details open>
+<summary><b>01 — ARMA RADIO TRANSLATOR</b> | ACTIVE</summary>
 
-`PROXMOX` `OLLAMA` `FASTER-WHISPER` `CISCO` `OPNSENSE` `WIREGUARD` `GIT`
+A local Russian-to-English radio translation experiment for Arma Reforger.
 
-### `04 // INTERESTS & OBSESSIONS`
+- Python
+- Faster-Whisper
+- NVIDIA CUDA
+- Local speech recognition
 
-- Old computers and questionable second-hand hardware
-- Linux, networking, servers and virtualization
-- Local AI and speech recognition
-- Robotics and animatronics
-- Retro computing, BBS systems and the old internet
-- Game servers and tinkering with games
+**[ ACCESS PROJECT REPOSITORY →](https://github.com/evgeniydragjevic/arma-radio-translator)**
 
-### `05 // COMMUNICATIONS`
+</details>
 
-```text
-Incoming connections: ACCEPTED
-Remote shell:         NOT PUBLIC
-File transfers:       AVAILABLE VIA GITHUB
-```
+<details>
+<summary><b>02 — DATACENTER HOMELAB</b> | ONGOING</summary>
 
-GitHub: [github.com/evgeniydragjevic](https://github.com/evgeniydragjevic)
+A personal datacenter-style homelab dedicated to server hardware, virtualization, networking, and experimentation.
+
+Hardware and infrastructure include:
+
+- Dual-rack server infrastructure
+- NVIDIA Tesla M60 16 GB
+- NVIDIA Tesla P100 SXM2 16 GB
+- Dell PowerEdge servers
+- Cisco networking equipment
+- Proxmox and Linux
+- Self-hosted services and virtualization
+
+An ongoing playground for learning enterprise infrastructure and experimenting with server-grade hardware.
+
+</details>
+
+<details>
+<summary><b>03 — ROBOTICS & AUTOMATION</b> | EXPERIMENTAL</summary>
+
+Small electronics, microcontrollers, animatronics, and local AI integration.
+
+- ESP32
+- Raspberry Pi
+- Python
+- Ollama
+- Servo control
+
+</details>
+
+---
+
+### `04. HARDWARE INVENTORY`
+
+| COMPONENT | CONFIGURATION |
+|:---|:---|
+| Main CPU | Intel Core i7-10700 |
+| Main GPU | NVIDIA GeForce RTX 3070 |
+| AI accelerator | NVIDIA Tesla M60 16 GB |
+| AI accelerator | NVIDIA Tesla P100 SXM2 16 GB |
+| Server platform | Dell PowerEdge |
+| Operating systems | Windows 10 / Linux Mint |
+| Virtualization | Proxmox |
+| Networking | Cisco / OPNsense / WireGuard |
+
+---
+
+### `05. SOFTWARE ENVIRONMENT`
+
+<div align="center">
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://kernel.org)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)](https://microsoft.com/windows)
+[![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://nvidia.com)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com)
+
+</div>
+
+---
+
+### `06. INTERESTS`
+
+`RETRO COMPUTING` · `HOMELAB` · `LINUX` · `NETWORKING`
+
+`LOCAL AI` · `ROBOTICS` · `ELECTRONICS` · `GAME SERVERS`
+
+`BBS SYSTEMS` · `OLD HARDWARE` · `THE EARLY INTERNET`
 
 ---
 
 <div align="center">
 
+### CONNECTION TERMINATED
+
 ```text
-==================================================================
-              YOU ARE CONNECTED TO NODE BG-011
+------------------------------------------------
+       THANK YOU FOR VISITING NODE BG-011
 
-                   THANK YOU FOR VISITING.
-
-                     END OF TRANSMISSION
-==================================================================
+             ALL SYSTEMS OPERATIONAL
+                 END OF FILE
+------------------------------------------------
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=12" />
-
-<sub>EST. 2026 · BUILT WITH LSD AND OLD HARDWARE</sub>
+<sub>PERSONAL HOMEPAGE · BELGRADE, YUGOSLAVIA · 2026</sub>
 
 </div>
+
