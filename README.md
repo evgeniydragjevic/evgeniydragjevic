@@ -1,53 +1,100 @@
 
 <div align="center">
 
-# ☭ EVGENIY'S WORKSHOP ☭
+```text
 
-`[ SYSTEM ONLINE ]` ` [ EST. 2026 ]` ` [ BELGRADE, YUGOSLAVIA ]`
+╔══════════════════════════════════════════════════════════╗
+║                                                          ║
+║            ███  █ █  ███  ███  █ █  ███  █ █             ║
+║            █    █ █  █    █    ███   █   █ █             ║
+║            ██   █ █  █ █  ███  ███   █    █              ║
+║            █    █ █  █ █  █    ███   █    █              ║
+║            ███   █   ███  ███  █ █  ███   █              ║
+║                                                          ║
+║              PERSONAL COMPUTER TERMINAL                  ║
+║                  BELGRADE, YUGOSLAVIA                    ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=18&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=500&lines=Welcome+to+my+little+corner+of+the+internet...;Exploring+the+world+of+computers...;Building+things+that+probably+shouldn't+exist." />
+```
 
-**━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━**
+`[ NODE: BG-011 ]` ` [ STATUS: ONLINE ]` ` [ MODE: INTERACTIVE ]`
+
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&size=16&duration=2500&pause=900&color=00FF66&center=true&vCenter=true&width=600&lines=Connecting+to+remote+host...;Handshake+established.;Welcome+to+my+little+corner+of+the+net.;Please+leave+your+shoes+at+the+door." />
 
 </div>
 
-### `> WHOAMI`
+---
 
-Hello! I'm Evgeniy. I'm an aspiring IT professional, homelab enthusiast, hardware tinkerer, and software hobbyist.
+### `01 // USER INFORMATION`
 
-I enjoy experimenting with old hardware, Linux, networking, virtualization, local AI, and anything that involves making computers do interesting things.
+```ini
+[USER]
+HANDLE       = evgeniy
+LOCATION     = Belgrade, Yugoslavia
+OCCUPATION   = aspiring IT professional
+INTERESTS    = computers, networks, hardware, software
+CURRENT_MODE = tinkering
+```
 
-### `> CURRENT PROJECTS`
+I like computers, old hardware, networking, Linux, self-hosting, and experimenting with things that probably don't need to be experimented with.
 
-| Project | Description | Status |
-|:--|:--|:--|
-| [Arma Radio Translator](https://github.com/evgeniydragjevic/arma-radio-translator) | Local Russian-to-English radio translation for Arma Reforger | Active |
-| Homelab | Self-hosted infrastructure, networking and virtualization | Ongoing |
-| Animatronic AI | Experiments with local LLMs and robotics | Planning |
+Usually found somewhere between a terminal window, a server rack, and a questionable hardware project.
 
-### `> HARDWARE / ENVIRONMENT`
+### `02 // PROJECT DIRECTORY`
 
-- **OS:** Windows 10 / Linux Mint
-- **GPU:** NVIDIA GeForce RTX 3070
-- **Virtualization:** Proxmox
-- **Networking:** Cisco, OPNsense, WireGuard
-- **AI:** Ollama, Faster-Whisper
-- **Languages:** Python (learning)
+| DIRECTORY | DESCRIPTION | STATE |
+|:---|:---|:---|
+| [arma-radio-translator](https://github.com/evgeniydragjevic/arma-radio-translator) | Local Russian-to-English radio translation for Arma Reforger | `ACTIVE` |
+| `/homelab` | Servers, virtualization, networking, self-hosted services | `ONGOING` |
+| `/robotics` | Animatronics, microcontrollers, local AI experiments | `IN DEVELOPMENT` |
 
-### `> INTERESTS`
+### `03 // SYSTEM CONFIGURATION`
 
-`HOMELAB` · `LINUX` · `NETWORKING` · `OLD HARDWARE` · `LOCAL AI` · `ROBOTICS` · `GAMING`
+[![Windows](https://img.shields.io/badge/Windows-10-0078D6?style=flat-square&logo=windows)](https://www.microsoft.com/windows)
+[![Linux Mint](https://img.shields.io/badge/Linux-Mint-87CF3E?style=flat-square&logo=linuxmint&logoColor=black)](https://linuxmint.com/)
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![NVIDIA](https://img.shields.io/badge/GPU-RTX_3070-76B900?style=flat-square&logo=nvidia&logoColor=white)](https://nvidia.com)
 
-### `> CONTACT / ELSEWHERE`
+**TOOLS & ENVIRONMENT**
 
-- GitHub: [@evgeniydragjevic](https://github.com/evgeniydragjevic)
+`PROXMOX` `OLLAMA` `FASTER-WHISPER` `CISCO` `OPNSENSE` `WIREGUARD` `GIT`
+
+### `04 // INTERESTS & OBSESSIONS`
+
+- Old computers and questionable second-hand hardware
+- Linux, networking, servers and virtualization
+- Local AI and speech recognition
+- Robotics and animatronics
+- Retro computing, BBS systems and the old internet
+- Game servers and tinkering with games
+
+### `05 // COMMUNICATIONS`
+
+```text
+Incoming connections: ACCEPTED
+Remote shell:         NOT PUBLIC
+File transfers:       AVAILABLE VIA GITHUB
+```
+
+GitHub: [github.com/evgeniydragjevic](https://github.com/evgeniydragjevic)
+
+---
 
 <div align="center">
 
-**━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━**
+```text
+==================================================================
+              YOU ARE CONNECTED TO NODE BG-011
 
-`END OF TRANSMISSION`
+                   THANK YOU FOR VISITING.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=30&section=footer" />
+                     END OF TRANSMISSION
+==================================================================
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=12" />
+
+<sub>EST. 2026 · BUILT WITH LSD AND OLD HARDWARE</sub>
 
 </div>
